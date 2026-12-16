@@ -35,7 +35,7 @@
 		"texsvg": "^4.0.3",
 		"typescript": "^6.0.3",
 		"vitest": "^5.1.1",
-		"wrangler": "^4.167.0"
+		"wrangler": "^4.172.1"
 	},
 	"allowScripts": {
 		"esbuild": true,
