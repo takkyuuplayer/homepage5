@@ -19,23 +19,23 @@
 		"test:watch": "vitest"
 	},
 	"dependencies": {
-		"@astrojs/cloudflare": "^14.4.9",
+		"@astrojs/cloudflare": "^15.0.0",
 		"@tailwindcss/vite": "^4.3.5",
 		"astro": "^7.4.13",
-		"fast-xml-parser": "^5.12.1",
+		"fast-xml-parser": "^5.12.2",
 		"tailwindcss": "^4.3.3",
-		"temml": "^0.14.0"
+		"temml": "^0.14.1"
 	},
 	"devDependencies": {
 		"@astrojs/check": "^0.9.12",
-		"@types/node": "^26.6.6",
-		"prettier": "^3.10.1",
+		"@types/node": "^26.6.12",
+		"prettier": "^3.10.3",
 		"prettier-plugin-astro": "^1.1.2",
 		"prettier-plugin-tailwindcss": "^0.8.1",
-		"texsvg": "^4.0.3",
+		"texsvg": "^4.0.4",
 		"typescript": "^6.0.3",
-		"vitest": "^5.1.1",
-		"wrangler": "^4.172.1"
+		"vitest": "^5.1.2",
+		"wrangler": "^4.177.0"
 	},
 	"allowScripts": {
 		"esbuild": true,
